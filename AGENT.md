@@ -1,4 +1,4 @@
-# AGENT.md — Post-Pull Sync, Database Setup & Zero-Glitch Verification Plan
+# AGENT.md — Post-Pull Sync, Database Setup & Zero-Glitch Verification Plan.
 
 Operational runbook for bringing up **SolarTracker (`esp32-solar-tracker-bringup`)** cleanly after pulling a new update — covering Cloudflare D1 database creation & migration, Worker API deployment, Web UI + local Node server sync, ESP32 firmware configuration/flashing, and full verification.
 
